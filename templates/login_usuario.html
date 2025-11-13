@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block title %}Login do Usuário - Propostas360°{% endblock %}
+{% block content %}
+<h1 class="text-3xl font-bold text-yellow-400 mb-6 text-center">Login - Usuário</h1>
+
+<form method="POST" class="max-w-md mx-auto bg-gray-900 p-8 rounded-2xl shadow-lg space-y-4">
+  <input type="email" name="email" placeholder="E-mail" required
+         class="w-full p-3 rounded bg-gray-800 text-white border border-gray-700 focus:ring-2 focus:ring-yellow-400">
+  <input type="password" name="password" placeholder="Senha" required
+         class="w-full p-3 rounded bg-gray-800 text-white border border-gray-700 focus:ring-2 focus:ring-yellow-400">
+  <button type="submit"
+          class="w-full bg-yellow-400 text-gray-900 py-3 rounded-full font-semibold hover:bg-yellow-300 transition">
+    Entrar
+  </button>
+  <p class="text-center text-gray-400 text-sm">
+    Não tem uma conta? <a href="{{ url_for('register') }}" class="text-yellow-400 hover:underline">Registre-se</a>
+  </p>
+</form>
+{% endblock %}

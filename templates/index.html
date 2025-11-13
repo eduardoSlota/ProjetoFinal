@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Propostas360° - Sistema Comercial</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-b from-black via-gray-950 to-gray-900 text-white overflow-x-hidden">
+  {% include 'nav.html' %}
+
+
+  <section class="pt-32 pb-24 text-center relative overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-r from-yellow-500/10 via-transparent to-yellow-500/10 blur-3xl"></div>
+    <div class="relative z-10 px-6">
+      <h1 class="text-5xl md:text-6xl font-extrabold mb-6 leading-tight">
+        Conecte <span class="text-yellow-400">Empresas</span> e <span class="text-yellow-400">Clientes</span> com Eficiência
+      </h1>
+      <p class="text-gray-400 text-lg max-w-2xl mx-auto mb-10">
+        O <span class="text-yellow-400 font-semibold">Propostas360°</span> transforma a forma como você gerencia e adquire serviços — 
+        simples, rápido e profissional.
+      </p>
+
+      <div class="flex justify-center gap-6">
+        <a href="{{ url_for('login_empresa') }}"
+           class="bg-yellow-400 text-gray-900 font-semibold px-8 py-3 rounded-full hover:bg-yellow-300 hover:-translate-y-1 transition transform">
+           Sou Empresa
+        </a>
+        <a href="{{ url_for('login_usuario') }}"
+           class="border-2 border-yellow-400 text-yellow-400 font-semibold px-8 py-3 rounded-full hover:bg-yellow-400 hover:text-gray-900 hover:-translate-y-1 transition transform">
+           Sou Usuário
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8 mt-12">
+    <div class="bg-gray-900/70 backdrop-blur-md border border-gray-800 p-8 rounded-3xl hover:shadow-[0_0_20px_rgba(250,204,21,0.3)] transition">
+      <h2 class="text-yellow-400 text-xl font-bold mb-2">📈 Para Empresas</h2>
+      <p class="text-gray-300">Crie e gerencie seus serviços, receba propostas e feche negócios sem complicação.</p>
+    </div>
+
+    <div class="bg-gray-900/70 backdrop-blur-md border border-gray-800 p-8 rounded-3xl hover:shadow-[0_0_20px_rgba(250,204,21,0.3)] transition">
+      <h2 class="text-yellow-400 text-xl font-bold mb-2">🤝 Para Usuários</h2>
+      <p class="text-gray-300">Encontre serviços de confiança, envie propostas e acompanhe seus pedidos facilmente.</p>
+    </div>
+
+    <div class="bg-gray-900/70 backdrop-blur-md border border-gray-800 p-8 rounded-3xl hover:shadow-[0_0_20px_rgba(250,204,21,0.3)] transition">
+      <h2 class="text-yellow-400 text-xl font-bold mb-2">⚡ Agilidade Total</h2>
+      <p class="text-gray-300">Fluxo intuitivo e moderno, projetado para resultados rápidos e profissionais.</p>
+    </div>
+  </section>
+
+  <section class="mt-20 py-16 bg-gradient-to-r from-yellow-500/10 via-yellow-400/5 to-transparent text-center">
+    <h2 class="text-3xl font-bold mb-4">Comece a usar o Propostas360° hoje</h2>
+    <p class="text-gray-400 mb-8">Crie sua conta e veja como é simples gerenciar propostas comerciais de forma moderna.</p>
+    <a href="{{ url_for('register') }}"
+       class="bg-yellow-400 text-gray-900 px-10 py-3 rounded-full font-semibold hover:bg-yellow-300 transition">
+       Criar Conta Gratuitamente
+    </a>
+  </section>
+
+  <footer class="bg-black/60 border-t border-gray-800 py-6 mt-10 text-sm text-gray-400 text-center">
+    © {{ current_year }} Propostas360°. Todos os direitos reservados.
+  </footer>
+</body>
+</html>

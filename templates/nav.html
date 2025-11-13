@@ -1,0 +1,23 @@
+<nav class="fixed top-0 left-0 w-full z-50 bg-black/40 backdrop-blur-md border-b border-gray-800">
+    <div class="max-w-7xl mx-auto px-8 py-4 flex items-center justify-between">
+      <a href="{{ url_for('index') }}" class="text-2xl font-extrabold text-brand-yellow tracking-tight hover:scale-105 transition">
+        Propostas<span class="text-white">360°</span>
+      </a>
+  
+      <div class="flex items-center gap-6 text-sm font-medium">
+        {% if not session.get('user_id') %}
+          <a href="{{ url_for('index') }}" class="hover:text-brand-yellow transition">Home</a>
+          <a href="{{ url_for('register') }}" class="hover:text-brand-yellow transition">Registrar</a>
+          <a href="{{ url_for('login_empresa') }}" class="hover:text-brand-yellow transition">Empresa</a>
+          <a href="{{ url_for('login_usuario') }}" class="hover:text-brand-yellow transition">Usuário</a>
+        {% elif session.get('role') == 'company' %}
+          <a href="{{ url_for('empresa_dashboard') }}" class="hover:text-brand-yellow transition">Meus Serviços</a>
+          <a href="{{ url_for('logout') }}" class="text-red-400 hover:text-red-300 transition">Sair</a>
+        {% elif session.get('role') == 'user' %}
+          <a href="{{ url_for('usuario_dashboard') }}" class="hover:text-brand-yellow transition">Serviços</a>
+          <a href="{{ url_for('logout') }}" class="text-red-400 hover:text-red-300 transition">Sair</a>
+        {% endif %}
+      </div>
+    </div>
+  </nav>
+  

@@ -1,0 +1,23 @@
+{% extends 'base.html' %}
+{% block title %}Novo Serviço{% endblock %}
+{% block content %}
+<h1>Cadastro de Serviço</h1>
+<form method="post">
+  {{ form.hidden_tag() }}
+  <div class="form-row">
+    {{ form.title.label }}<br>{{ form.title(size=60) }}
+  </div>
+  <div class="form-row">
+    {{ form.description.label }}<br>{{ form.description(rows=4, cols=60) }}
+  </div>
+  <div class="form-row">
+    {{ form.price.label }}<br>{{ form.price(step='0.01') }}
+  </div>
+  <div class="form-row">
+    {{ form.active() }} {{ form.active.label }}
+  </div>
+  <div class="form-row">
+    {{ form.submit(class_='btn') }}
+  </div>
+</form>
+{% endblock %}

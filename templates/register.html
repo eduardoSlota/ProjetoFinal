@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block title %}Registrar-se - Propostas360°{% endblock %}
+{% block content %}
+<h1 class="text-3xl font-bold text-yellow-400 mb-6 text-center">Crie sua conta</h1>
+
+<form method="POST" class="max-w-md mx-auto bg-gray-900 p-8 rounded-2xl shadow-lg space-y-4">
+  <input type="text" name="name" placeholder="Nome completo" required
+         class="w-full p-3 rounded bg-gray-800 text-white border border-gray-700 focus:ring-2 focus:ring-yellow-400">
+  <input type="email" name="email" placeholder="E-mail" required
+         class="w-full p-3 rounded bg-gray-800 text-white border border-gray-700 focus:ring-2 focus:ring-yellow-400">
+  <input type="password" name="password" placeholder="Senha" required
+         class="w-full p-3 rounded bg-gray-800 text-white border border-gray-700 focus:ring-2 focus:ring-yellow-400">
+  <select name="role" required
+          class="w-full p-3 rounded bg-gray-800 text-white border border-gray-700 focus:ring-2 focus:ring-yellow-400">
+    <option value="">Selecione o tipo de conta</option>
+    <option value="company">Empresa</option>
+    <option value="user">Usuário</option>
+  </select>
+  <button type="submit"
+          class="w-full bg-yellow-400 text-gray-900 py-3 rounded-full font-semibold hover:bg-yellow-300 transition">
+    Registrar
+  </button>
+</form>
+{% endblock %}
